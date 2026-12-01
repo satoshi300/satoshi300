@@ -143,15 +143,17 @@ HTML5 • CSS3 • Flexbox • Media Queries
 - Advanced React
 - API architecture
 - Clean code practices
-- Modern JavaScript patterns
+- TypeScript fundamentals
+- Next.js and the App Router
 
 ---
 
-# 🎯 Goals for 2026
+# 🎯 Goals for 2027
 
-- Land my first **Junior Developer position**
-- Build a strong **GitHub portfolio**
-- Improve my **JavaScript and React skills**
+- Learn **TypeScript** to build type-safe applications
+- Learn **Next.js** to build modern React applications
+- Learn **PHP** to develop backend applications and APIs
+- Build full-stack projects combining frontend and backend skills to become a **Full-Stack Developer**
 
 ---
 
